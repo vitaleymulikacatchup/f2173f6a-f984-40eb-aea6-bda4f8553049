@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
@@ -265,9 +265,7 @@ export default function Home() {
             "https://pixabay.com/get/gb80388b83e177fe6e3d46129ad129375454f814740d2703d5ba80c344288371836eb8cd1e6cecd932354c5864924d6c43172002290dfbe304ebb407562f5dece_1280.jpg",
             "https://pixabay.com/get/g8e3a4733f0826a3584832233f267f64d0873b51b0975bb5d6300bf778c7ca6a048f758fe3bd5de36cf69d56946c39614c847a71e38100604b1980cf4086c36a2_1280.jpg",
             "https://pixabay.com/get/gc21eeaeddf2b03b77b3af806758d9a0298221fe11ab73284b8f3ec2bfcf8c5edcba10aa34fface8d60da28d19bf4bd9582ef1de50192b8ca93e7517f16e258a8_1280.jpg",
-            "https://pixabay.com/get/g0a6f258c9d05a2a6dd4183e83899c25659b6da60160e44a49bf9488dc72148b9a3edd1d212da36bfd88e1ee0d1ca86b40193a1e22582565bb2869e7905d6128d_1280.jpg",
-            "https://pixabay.com/get/g3a359c9ce80266172471c28d606bafc10bff9feb83e86be3ff13cff031c74882c87d1cc99b22dba24a05c8982374213d4d9400703297e2f2b90513dd3bd19491_1280.jpg",
-            "https://pixabay.com/get/g3d7f61b69dd1aea2109bb388b2d0351bc423bd9dfd62d2e196b836f90b70722b047e63c50350419cca12c9fd38168bb97db46f06a82b6d6e8b2029c6e12a1cbe_1280.jpg"
+            "https://pixabay.com/get/g0a6f258c9d05a2a6dd4183e83899c25659b6da60160e44a49bf9488dc72148b9a3edd1d212da36bfd88e1ee0d1ca86b40193a1e22582565bb2869e7905d6128d_1280.jpg"
           ]}
         />
       </div>
@@ -379,7 +377,6 @@ export default function Home() {
               ]
             }
           ]}
-          brandName="AeroDesign"
           copyrightText="© 2025 | AeroDesign Studios"
         />
       </div>
